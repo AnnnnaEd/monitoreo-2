@@ -1,0 +1,169 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000; /* Fondo negro */
+  color: #00FF41; /* Verde neón */
+  font-family: 'Courier New', Courier, monospace; /* Fuente estilo consola */
+  overflow: hidden;
+}
+
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.9); /* Fondo oscuro con transparencia */
+  border: 1px solid #00FF41;
+  box-shadow: 0 0 15px #00FF41;
+  padding: 20px;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.title {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #00FF41;
+  text-shadow: 0 0 8px #00FF41;
+}
+
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+input[type="text"], input[type="password"] {
+  width: 80%;
+  padding: 10px;
+  background-color: #000;
+  color: #00FF41;
+  border: 1px solid #00FF41;
+  border-radius: 5px;
+  margin-right: 10px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #00FF41;
+  color: #000;
+  border: 1px solid #00FF41;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #009933;
+}
+
+.message-box {
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid #00FF41;
+  border-radius: 10px;
+  padding: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  color: #00FF41;
+  text-align: left;
+}
+
+.message {
+  padding: 8px;
+  margin-bottom: 8px;
+  background-color: #001a00;
+  border: 1px solid #00FF41;
+  border-radius: 5px;
+  word-wrap: break-word;
+}
+
+.message.sent {
+  text-align: right;
+}
+
+.message.received {
+  text-align: left;
+}
+
+.link {
+  color: #00FF41;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.form-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.file-upload {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #00FF41;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+  transition: background-color 0.3s ease;
+}
+
+.file-upload:hover {
+  background-color: #009933;
+}
+
+/* Media queries para un diseño responsivo */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  input[type="text"], input[type="password"] {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .message-box {
+    max-height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .message {
+    max-width: 100%;
+  }
+
+  .file-upload {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+}
